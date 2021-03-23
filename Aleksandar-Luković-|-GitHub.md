@@ -7,4 +7,3 @@
 > [Faculty | Projects | Courses | Papers | Interests](https://aleksandarlukovic.herokuapp.com/profil/faculty)<br/> 
 > [Aleksandar Luković | Telecommunications](https://aleksandarlukovic.herokuapp.com/telekomunikacije)<br/> 
 > [Aleksandar Luković - JavaScript | Website | New](https://aleksandar-js.herokuapp.com)<br/>
-
